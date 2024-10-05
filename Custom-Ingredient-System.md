@@ -2,6 +2,8 @@
 
 The custom ingredient system in the Recipes API allows for flexibility when defining recipe ingredients, supporting both standard items and custom items from external plugins. You can even implement your own custom ingredient types to fit your needs. This guide will walk you through the available options and show you how to implement them both in Java and YAML.
 
+You can view the implementation in [RecipeConfiguration Class](https://github.com/Traqueur-dev/RecipesAPI/blob/main/src/main/java/fr/traqueur/recipes/impl/domains/recipes/RecipeConfiguration.java).
+
 #### Ingredient Types
 
 The Recipes API supports multiple ingredient types, each represented by different classes. 
