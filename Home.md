@@ -18,7 +18,7 @@
 ---
 
 ### Quick Start Guide
-- Check the [Installation](#installation) page to set up the your project with the api.
+- Check the [Installation](https://github.com/Traqueur-dev/RecipesAPI/wiki/Installation-Guide) page to set up the your project with the api.
 - Learn how to [Create Custom Recipes](#creating-recipes) using the API.
 
 #### Useful Links:
