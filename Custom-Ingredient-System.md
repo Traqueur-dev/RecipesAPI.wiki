@@ -35,40 +35,13 @@ This table provides an overview of the various ingredient customization options 
 
 You can create and register your own custom ingredient classes by implementing the `Ingredient` interface. 
 
-### ItemStackIngredient
-
-An `ItemStackIngredient` represents an item in Minecraft with optional custom metadata, such as lore, custom model data, and enchantments. This ingredient type can handle basic and complex items with specific properties.
-
-Here’s an example of how to define an `ItemStackIngredient`:
-
-```java
-import org.bukkit.Material;
-import org.bukkit.inventory.ItemStack;
-
-ItemStack diamondItem = new ItemStack(Material.DIAMOND);
-ItemStackIngredient diamondIngredient = new ItemStackIngredient(diamondItem, 'D');
-```
-
-This will create an ingredient representing a `diamond` item in the recipe.
-
-### ItemsAdderIngredient
-
-For plugins like **ItemsAdder**, which allow custom items to be added to Minecraft, the API provides the `ItemsAdderIngredient` class. This class ensures that custom items from **ItemsAdder** are correctly recognized as recipe ingredients.
-
-Here’s an example of how to define an `ItemsAdderIngredient`:
-
-```java
-import dev.lone.itemsadder.api.CustomStack;
-import fr.traqueur.recipes.impl.hook.hooks.ItemsAdderIngredient;
-
-ItemsAdderIngredient customIngredient = new ItemsAdderIngredient("custom_namespace:custom_item", 'C');
-```
-
-This will create an ingredient representing an item from **ItemsAdder** with the specified namespace and ID.
-
 ### Defining Ingredients in YAML
 
 When defining a recipe in YAML, ingredients can be specified using **Base64-encoded ItemStacks**. This encoding allows custom items, metadata, and attributes to be preserved and properly recognized within the recipe.
+
+For ingredients that come from a third-party plugin (e.g., ItemsAdder), you must follow the format <plugin_name>:<id>, where <id> is the custom implementation for the third-party plugin.
+
+So for ItemStack replace <plugin_name> by "itemstack" and use base64 format, for tag replace by "tag", for material use "material".
 
 Below is an example YAML configuration for a crafting recipe:
 
