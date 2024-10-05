@@ -2,8 +2,6 @@
 
 The custom ingredient system in the Recipes API allows for flexibility when defining recipe ingredients, supporting both standard items and custom items from external plugins. You can even implement your own custom ingredient types to fit your needs. This guide will walk you through the available options and show you how to implement them both in Java and YAML.
 
-You can view the implementation in [RecipeConfiguration Class](https://github.com/Traqueur-dev/RecipesAPI/blob/main/src/main/java/fr/traqueur/recipes/impl/domains/recipes/RecipeConfiguration.java).
-
 #### Ingredient Types
 
 The Recipes API supports multiple ingredient types, each represented by different classes. 
@@ -44,6 +42,8 @@ When defining a recipe in YAML, ingredients can be specified using **Base64-enco
 For ingredients that come from a third-party plugin (e.g., ItemsAdder), you must follow the format <plugin_name>:<id>, where <id> is the custom implementation for the third-party plugin.
 
 So for ItemStack replace <plugin_name> by "itemstack" and use base64 format, for tag replace by "tag", for material use "material".
+
+You can view the implementation in [RecipeConfiguration Class](https://github.com/Traqueur-dev/RecipesAPI/blob/main/src/main/java/fr/traqueur/recipes/impl/domains/recipes/RecipeConfiguration.java).
 
 Below is an example YAML configuration for a crafting recipe:
 
