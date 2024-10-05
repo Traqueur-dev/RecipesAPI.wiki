@@ -118,7 +118,9 @@ In this case, a custom ingredient is smelted to produce diamonds.
 
 ### YAML Implementation
 
-RecipesAPI also allows you to define custom recipes through YAML files. Here’s an example of a basic `example.yml` configuration for a shaped recipe:
+RecipesAPI also allows you to define custom recipes through YAML files. The result of the recipe is an ItemStack encoded in Base64 format. This allows for handling custom items with unique properties such as enchantments, custom names, and lore.
+
+Here’s an example of a basic `example.yml` configuration for a shaped recipe:
 
 #### Example YAML Configuration (Shaped Recipe)
 
@@ -141,7 +143,7 @@ pattern:
   - "##"
 
 result:
-  item: "material:diamond"
+  item: "H4sIAAAAAAAA/02QPUsDQRCGJ5dEC4vE2Ala2dhsKkEIKYSgHFwSIYWC1V4cjsvt3m72Zo+LhWCjhY2F1lpY5rf4G8RaC21s3XxAnGYG5pl33pnpF1QzA9vKRCy0SRITsxQLFit2ZrjWaH5OTz6/G6rqQSmAsuSaoBaMeM6bM7DZ5bpVaCdxMFSSRUpFApkrpUpdEgKHxHwpLfFQoIP3BmhiLuIrvDxWRsIyPPACqCQ4yQgaC3nB06jZD0dOoRXAWs6FxWwM11AptDWwdTHH2AxjS+zh7fy5nu0LD6DQTrVM4LXbBKWcoEITjXY2v7bo7P67OU5zTEmZCfMJ5YD4MHEnba4W+ClhhKbx8fL6e3N36J7hQ3VuqTBQX3E9K0M0t9OnnY3H9/ulj9qYYL3jH3X7vc4fK871uHEBAAA="
   amount: 64
 
 ingredients:
@@ -167,7 +169,7 @@ type: SMELTING
 group: example
 category: MISC
 result:
-  item: "material:diamond"
+  item: "H4sIAAAAAAAA/02QPUsDQRCGJ5dEC4vE2Ala2dhsKkEIKYSgHFwSIYWC1V4cjsvt3m72Zo+LhWCjhY2F1lpY5rf4G8RaC21s3XxAnGYG5pl33pnpF1QzA9vKRCy0SRITsxQLFit2ZrjWaH5OTz6/G6rqQSmAsuSaoBaMeM6bM7DZ5bpVaCdxMFSSRUpFApkrpUpdEgKHxHwpLfFQoIP3BmhiLuIrvDxWRsIyPPACqCQ4yQgaC3nB06jZD0dOoRXAWs6FxWwM11AptDWwdTHH2AxjS+zh7fy5nu0LD6DQTrVM4LXbBKWcoEITjXY2v7bo7P67OU5zTEmZCfMJ5YD4MHEnba4W+ClhhKbx8fL6e3N36J7hQ3VuqTBQX3E9K0M0t9OnnY3H9/ulj9qYYL3jH3X7vc4fK871uHEBAAA="
   amount: 64
 ingredients:
   - item: "material:stone"
